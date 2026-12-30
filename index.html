@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alejandro Sánchez · Frontend Developer</title>
+  <title>Alejandro Sánchez · Senior Frontend Engineer (Angular)</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-  <meta name="description" content="Senior Frontend Developer specialising in Angular. 5 years of experience including 2 years at CERN Geneva. Open to remote roles." />
-  <meta property="og:title" content="Alejandro Sánchez · Frontend Developer" />
-  <meta property="og:description" content="Senior Frontend Developer specialising in Angular. 5 years of experience, 2 years at CERN Geneva. Open to remote roles." />
+  <meta name="description" content="Senior Frontend Engineer specialised in Angular. 5 years of experience, including 2 years at CERN in Geneva. EU citizen, open to remote or relocation." />
+  <meta property="og:title" content="Alejandro Sánchez · Senior Frontend Engineer (Angular)" />
+  <meta property="og:description" content="Senior Frontend Engineer specialised in Angular. 5 years of experience, including 2 years at CERN in Geneva. EU citizen, open to remote or relocation." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://asanchez.eu/photo.jpg" />
+  <meta property="og:image" content="https://asanchez.eu/og.png" />
   <meta property="og:url" content="https://asanchez.eu" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Alejandro Sánchez · Frontend Developer" />
-  <meta name="twitter:description" content="Senior Frontend Developer specialising in Angular. 2 years at CERN Geneva." />
-  <meta name="twitter:image" content="https://asanchez.eu/photo.jpg" />
+  <meta name="twitter:title" content="Alejandro Sánchez · Senior Frontend Engineer (Angular)" />
+  <meta name="twitter:description" content="Senior Frontend Engineer specialised in Angular. 5 years of experience, including 2 years at CERN in Geneva. EU citizen, open to remote or relocation." />
+  <meta name="twitter:image" content="https://asanchez.eu/og.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -649,7 +649,7 @@
 
     .projects-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
       gap: 1.5rem;
       max-width: 1100px;
     }
@@ -678,7 +678,8 @@
     }
     .project-icon { font-size: 1.8rem; }
 
-    .project-links { display: flex; gap: 0.8rem; }
+    .project-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.3rem 0.8rem; }
+    .project-links a { white-space: nowrap; }
 
     .project-link {
       color: var(--muted);
@@ -880,9 +881,7 @@
     <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
     <li><a href="#projects"   data-i18n="nav_projects">Projects</a></li>
     <li>
-      <a href="./Alejandro_Sanchez_CV_EN.pdf" download class="nav-cv cv-download" data-i18n="nav_cv">
-        ↓ CV
-      </a>
+      <a href="./Alejandro_Sanchez_CV_EN.pdf" download class="nav-cv cv-download" data-i18n="nav_cv">↓ CV</a>
     </li>
     <li><a href="#contact" class="nav-cta" data-i18n="nav_contact">Get in touch</a></li>
     <li>
@@ -899,16 +898,12 @@
   <div class="hero-glow"></div>
   <div class="hero-glow2"></div>
   <div class="hero-content">
-    <div class="hero-badge" data-i18n="hero_badge">Open to remote</div>
+    <div class="hero-badge" data-i18n="hero_badge">Open to remote or relocation</div>
     <h1 class="hero-title">
       <span data-i18n="hero_title1">Building interfaces</span><br>
       <span class="line2" data-i18n="hero_title2">that actually work.</span>
     </h1>
-    <p class="hero-sub" data-i18n="hero_sub">
-      I'm <strong>Alejandro Sánchez</strong>, a Senior Frontend Developer based in Murcia, Spain.
-      5 years building web applications, 4+ with Angular — including 2 years at <strong>CERN</strong> in Geneva,
-      one of the most demanding engineering environments in the world.
-    </p>
+    <p class="hero-sub" data-i18n="hero_sub">I'm <strong>Alejandro Sánchez</strong>, a Senior Frontend Engineer based in Murcia, Spain. 5 years of experience, around 4 with Angular, including 2 years at <span class="cern-inline">🔬 CERN</span> in Geneva. I also build AI agents with NestJS and the Claude API.</p>
     <div class="hero-actions">
       <a href="#projects" class="btn-primary" data-i18n="hero_cta_work">See my work →</a>
       <a href="#contact"  class="btn-secondary" data-i18n="hero_cta_contact">Get in touch</a>
@@ -924,26 +919,14 @@
       <p class="section-label" data-i18n="about_label">About me</p>
       <h2 class="section-title" data-i18n="about_title">Frontend engineer with a taste for hard problems.</h2>
       <div class="section-divider"></div>
-      <p data-i18n="about_p1">
-        I specialise in <strong>Angular</strong> — from architecting standalone component systems
-        to leading version migrations (v12 → v22). I've worked on projects ranging from
-        scientific research tools at CERN to enterprise client platforms at NEORIS,
-        including a migration project for <strong>Universidad Europea de Madrid</strong>.
-      </p>
-      <p data-i18n="about_p2">
-        I'm comfortable owning a project solo or embedded in a cross-functional Agile team.
-        My English is professional — I worked fully in English at CERN daily,
-        across standups, code reviews, and technical documentation with colleagues from 30+ countries.
-      </p>
-      <p data-i18n="about_p3">
-        Currently open to <strong>remote roles</strong>,
-        both full-time and contractor. EU timezone, no visa sponsorship needed.
-      </p>
+      <p data-i18n="about_p1">I specialise in <strong>Angular</strong>: standalone architecture, state management with Signals and NgRx, and version migrations. At NEORIS I led a migration from Angular 15 to 20 and built a component library shared across teams. Before that, I led frontend development in a 5-person team at <span class="cern-inline">🔬 CERN</span>.</p>
+      <p data-i18n="about_p2">I'm comfortable owning a project solo or embedded in a cross-functional Agile team. My English is professional — I worked fully in English at <span class="cern-inline">🔬 CERN</span> daily, across standups, code reviews, and technical documentation with colleagues from 30+ countries.</p>
+      <p data-i18n="about_p3">Open to <strong>remote roles</strong> or relocation, full-time or contractor. EU citizen, based in the CET timezone.</p>
     </div>
 
     <div class="about-stats reveal">
       <div class="stat-card">
-        <div class="stat-number">4+</div>
+        <div class="stat-number">~4</div>
         <div class="stat-label" data-i18n="stat1_label">Years with Angular</div>
       </div>
       <div class="stat-card">
@@ -973,7 +956,10 @@
         <span class="skill-tag highlight">Angular</span>
         <span class="skill-tag highlight">TypeScript</span>
         <span class="skill-tag highlight">RxJS</span>
-        <span class="skill-tag highlight">NgRx</span>
+        <span class="skill-tag highlight">Signals</span>
+        <span class="skill-tag highlight">NgRx / Signal Store</span>
+        <span class="skill-tag">Microfrontends</span>
+        <span class="skill-tag">Module / Native Federation</span>
         <span class="skill-tag">Angular Material</span>
         <span class="skill-tag">PrimeNG</span>
         <span class="skill-tag">Tailwind CSS</span>
@@ -1020,6 +1006,7 @@
         <span class="skill-tag">Webpack</span>
         <span class="skill-tag">Vite</span>
         <span class="skill-tag">Nx</span>
+        <span class="skill-tag">GitHub Actions</span>
       </div>
     </div>
     <div class="skill-category reveal">
@@ -1037,7 +1024,10 @@
     <div class="skill-category reveal">
       <div class="skill-cat-title"><span class="icon">◉</span> AI &amp; Tools</div>
       <div class="skill-tags">
-        <span class="skill-tag highlight">Claude (Anthropic)</span>
+        <span class="skill-tag highlight">Claude Code</span>
+        <span class="skill-tag highlight">Claude API</span>
+        <span class="skill-tag">AI agents</span>
+        <span class="skill-tag">LLM evaluation</span>
         <span class="skill-tag">Codeium</span>
         <span class="skill-tag">GitHub Copilot</span>
         <span class="skill-tag">Figma</span>
@@ -1061,14 +1051,14 @@
         <span class="timeline-company">NEORIS</span>
         <span class="timeline-period" data-i18n="neoris_period">Oct 2024 – Jul 2026</span>
       </div>
-      <div class="timeline-role" data-i18n="neoris_role">Software Developer · Murcia, Spain (Remote)</div>
+      <div class="timeline-role" data-i18n="neoris_role">Senior Software Developer · Murcia, Spain (Remote)</div>
       <ul class="timeline-desc">
-        <li data-i18n="neoris_li1">Frontend developer across multiple Angular projects — covering layout, functionality, bug fixing, and testing.</li>
-        <li data-i18n="neoris_li2">Key contributor to the UEM (Universidad Europea de Madrid) migration project, owning frontend delivery end-to-end.</li>
-        <li data-i18n="neoris_li3">Led Angular migration from v15 to v20 with zero regression across the existing codebase.</li>
-        <li data-i18n="neoris_li4">Built UI screens using a proprietary client component library.</li>
+        <li data-i18n="neoris_li1">Led the migration of an application from Angular 15 to 20, adopting standalone components and current framework APIs while preserving existing functionality.</li>
+        <li data-i18n="neoris_li2">Built a shared Angular component library reused across teams, and worked with a client's proprietary library on other projects.</li>
+        <li data-i18n="neoris_li3">Implemented state management with NgRx Signal Store and RxJS to handle real-time data in complex workflows.</li>
+        <li data-i18n="neoris_li4">Owned frontend delivery on the migration project for Universidad Europea de Madrid.</li>
         <li data-i18n="neoris_li5">Integrated CI/CD pipelines to automate build, test, and deployment workflows.</li>
-        <li data-i18n="neoris_li6">Worked both solo and in cross-functional Agile teams.</li>
+        <li data-i18n="neoris_li6">Worked across 4 product teams of 2–4 developers, reviewing code and mentoring junior developers.</li>
       </ul>
     </div>
 
@@ -1090,8 +1080,8 @@
       </div>
       <div class="timeline-role" data-i18n="cern_role">Software Developer · Geneva, Switzerland</div>
       <ul class="timeline-desc">
-        <li data-i18n="cern_li1">Led frontend development of full-stack internal tools using Angular and Flask at one of the world's most demanding scientific institutions.</li>
-        <li data-i18n="cern_li2">Migrated legacy Angular codebases to modern versions with lazy loading, improving performance significantly.</li>
+        <li data-i18n="cern_li1">Led frontend development in a 5-person international team building full-stack internal tools with Angular and Flask.</li>
+        <li data-i18n="cern_li2">Migrated legacy Angular applications to modern versions and introduced lazy loading, noticeably reducing the initial load time of internal dashboards.</li>
         <li data-i18n="cern_li3">Integrated Rundeck for automated job execution directly from the frontend.</li>
         <li data-i18n="cern_li4">Built a Python automation library eliminating 15+ hours/week of manual processes across multiple teams.</li>
         <li data-i18n="cern_li5">Worked entirely in English — standups, code reviews, documentation, and demos with colleagues from 30+ countries.</li>
@@ -1107,8 +1097,8 @@
       <div class="timeline-role" data-i18n="cloverdoc_role">Software Developer · Orihuela, Spain</div>
       <ul class="timeline-desc">
         <li data-i18n="cloverdoc_li1">Built Python automation scripts for PDF invoice data extraction and compliance checks.</li>
-        <li data-i18n="cloverdoc_li2">Automated ETL workflows achieving a 30% increase in data processing efficiency.</li>
-        <li data-i18n="cloverdoc_li3">Engineered error-handling frameworks that reduced processing failures significantly.</li>
+        <li data-i18n="cloverdoc_li2">Automated the ETL workflows that process data and load it into MySQL.</li>
+        <li data-i18n="cloverdoc_li3">Added error handling to reduce processing failures.</li>
       </ul>
     </div>
 
@@ -1123,6 +1113,48 @@
 
     <div class="project-card reveal">
       <div class="project-header">
+        <div class="project-icon">🤖</div>
+        <div class="project-links">
+          <a href="https://ai-dev-assistant-alpha.vercel.app" target="_blank" rel="noopener" class="project-link">↗ Live</a>
+          <a href="https://github.com/aleexst99/ai-dev-assistant" target="_blank" rel="noopener" class="project-link">↗ Frontend</a>
+          <a href="https://github.com/aleexst99/ai-gateway" target="_blank" rel="noopener" class="project-link">↗ Backend</a>
+        </div>
+      </div>
+      <div class="project-title">AI Dev Assistant</div>
+      <p class="project-desc" data-i18n="ai_desc">AI assistant for Angular developers. An agent queries npm and GitHub behind a NestJS gateway that keeps the API key server-side and streams answers and tool activity in real time. An evaluation suite with 8 automated checks compares prompts: the refined one passes 97%, against 62% for a basic version. Demo access code on request.</p>
+      <div class="project-stack">
+        <span class="project-tag">Angular</span>
+        <span class="project-tag">Signals</span>
+        <span class="project-tag">NestJS</span>
+        <span class="project-tag">Claude API</span>
+        <span class="project-tag">SSE</span>
+        <span class="project-tag">TypeScript</span>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon">📊</div>
+        <div class="project-links">
+          <a href="https://github.com/aleexst99/financial-dashboard" target="_blank" rel="noopener" class="project-link">↗ GitHub</a>
+        </div>
+      </div>
+      <div class="project-title">Financial Dashboard</div>
+      <p class="project-desc" data-i18n="fd_desc">Microfrontend application in an Nx monorepo: a shell that loads three remotes at runtime and talks to them through an event bus. Includes session state with NgRx and a NestJS and PostgreSQL API with JWT authentication and refresh token rotation.</p>
+      <div class="project-stack">
+        <span class="project-tag">Angular 22</span>
+        <span class="project-tag">Native Federation</span>
+        <span class="project-tag">Nx</span>
+        <span class="project-tag">NgRx</span>
+        <span class="project-tag">NestJS</span>
+        <span class="project-tag">PostgreSQL</span>
+        <span class="project-tag">Docker</span>
+        <span class="project-tag">GitHub Actions</span>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-header">
         <div class="project-icon">✈️</div>
         <div class="project-links">
           <a href="https://travelingmemories.eu" target="_blank" rel="noopener" class="project-link">↗ Live</a>
@@ -1130,9 +1162,7 @@
         </div>
       </div>
       <div class="project-title">Traveling Memories</div>
-      <p class="project-desc" data-i18n="tm_desc">
-        Full-stack travel journal app where users log visited countries, write trip entries and explore destinations on an interactive 3D globe. Features CI/CD pipelines, 92 passing tests, image uploads via Cloudinary, and city autocomplete.
-      </p>
+      <p class="project-desc" data-i18n="tm_desc">Full-stack travel journal app where users log visited countries, write trip entries and explore destinations on an interactive 3D globe. Features CI/CD pipelines, around 90 unit tests, image uploads via Cloudinary, and city autocomplete.</p>
       <div class="project-stack">
         <span class="project-tag">Angular 19</span>
         <span class="project-tag">TypeScript</span>
@@ -1155,9 +1185,7 @@
         </div>
       </div>
       <div class="project-title">Core Investment</div>
-      <p class="project-desc" data-i18n="ci_desc">
-        Personal finance app with dashboard, transaction management, budget tracking per category, scheduled recurring expenses, and data visualisation charts. Built with React and Supabase (PostgreSQL) with full authentication.
-      </p>
+      <p class="project-desc" data-i18n="ci_desc">Personal finance app with dashboard, transaction management, budget tracking per category, scheduled recurring expenses, and data visualisation charts. Built with React and Supabase (PostgreSQL) with full authentication.</p>
       <div class="project-stack">
         <span class="project-tag">React 18</span>
         <span class="project-tag">TypeScript</span>
@@ -1201,9 +1229,7 @@
     <h2 class="section-title" data-i18n="testimonial_title">What colleagues say.</h2>
     <div class="section-divider"></div>
     <div class="testimonial-quote">
-      <p class="testimonial-text" data-i18n="testimonial_text">
-        "Alejandro was an outstanding developer during his two years at CERN. He took full ownership of our internal Angular tools, delivered a Python automation library that saved the team over 15 hours a week, and was always the first to raise the bar on code quality. Working in a multinational environment with engineers from 30+ countries, his communication and technical skills were consistently top-tier."
-      </p>
+      <p class="testimonial-text" data-i18n="testimonial_text">"Alejandro took on the task of building a Python-based core library to streamline functionalities spread across various Rundeck jobs. He incorporated bug fixes and essential features that were gradually introduced in our production infrastructure. He is friendly, calm, and an attentive listener, showing interest in learning and producing results — he proactively engaged in training and collaboration, which enabled him to contribute effectively across the team."</p>
     </div>
     <div class="testimonial-author">
       <div class="testimonial-avatar">DC</div>
@@ -1218,20 +1244,15 @@
 <section id="contact">
   <div class="contact-inner reveal">
     <p class="section-label" data-i18n="contact_label">Let's talk</p>
-    <h2 class="section-title" data-i18n="contact_title">Open to remote opportunities.</h2>
+    <h2 class="section-title" data-i18n="contact_title">Let's build something together.</h2>
     <div class="section-divider"></div>
-    <p class="contact-sub" data-i18n="contact_sub">
-      Senior Angular developer, EU timezone, no visa sponsorship needed.<br>
-      Available for full-time roles and contractor projects.
-    </p>
+    <p class="contact-sub" data-i18n="contact_sub">Senior Angular developer, EU citizen, CET timezone.<br>Available for full-time roles and contractor projects.</p>
     <div class="contact-links">
       <a href="mailto:alexsateru@gmail.com" class="contact-link email">✉ alexsateru@gmail.com</a>
       <a href="https://linkedin.com/in/alejandrosanchezteruel" target="_blank" rel="noopener" class="contact-link social">in LinkedIn</a>
       <a href="https://github.com/aleexst99" target="_blank" rel="noopener" class="contact-link social">⌥ GitHub</a>
     </div>
-    <p class="contact-reference" data-i18n="contact_reference">
-      Reference available: <strong>Abel Cabezas Alonso</strong> · <span class="cern-inline" style="font-size:0.78rem">⚛️ CERN</span> · <a href="mailto:acabezas@cern.ch">acabezas@cern.ch</a>
-    </p>
+    <p class="contact-reference" data-i18n="contact_reference">References available on request.</p>
   </div>
 </section>
 
@@ -1249,10 +1270,10 @@
       nav_contact:    'Get in touch',
       nav_cv:         '↓ CV',
 
-      hero_badge:       'Open to remote',
+      hero_badge:       'Open to remote or relocation',
       hero_title1:      'Building interfaces',
       hero_title2:      'that actually work.',
-      hero_sub:         'I\'m <strong>Alejandro Sánchez</strong>, a Senior Frontend Developer based in Murcia, Spain. 5 years building web applications, 4+ with Angular — including 2 years at <span class="cern-inline">🔬 CERN</span> in Geneva, one of the most demanding engineering environments in the world.',
+      hero_sub:         'I\'m <strong>Alejandro Sánchez</strong>, a Senior Frontend Engineer based in Murcia, Spain. 5 years of experience, around 4 with Angular, including 2 years at <span class="cern-inline">🔬 CERN</span> in Geneva. I also build AI agents with NestJS and the Claude API.',
       hero_cta_work:    'See my work →',
       hero_cta_contact: 'Get in touch',
       hero_cta_cv:      '↓ Download CV',
@@ -1260,9 +1281,9 @@
 
       about_label: 'About me',
       about_title: 'Frontend engineer with a taste for hard problems.',
-      about_p1: 'I specialise in <strong>Angular</strong> — from architecting standalone component systems to leading version migrations (v12 → v22). I\'ve worked on projects ranging from scientific research tools at <span class="cern-inline">🔬 CERN</span> to enterprise client platforms at NEORIS, including a migration project for <strong>Universidad Europea de Madrid</strong>.',
+      about_p1: 'I specialise in <strong>Angular</strong>: standalone architecture, state management with Signals and NgRx, and version migrations. At NEORIS I led a migration from Angular 15 to 20 and built a component library shared across teams. Before that, I led frontend development in a 5-person team at <span class="cern-inline">🔬 CERN</span>.',
       about_p2: 'I\'m comfortable owning a project solo or embedded in a cross-functional Agile team. My English is professional — I worked fully in English at <span class="cern-inline">🔬 CERN</span> daily, across standups, code reviews, and technical documentation with colleagues from 30+ countries.',
-      about_p3: 'Currently open to <strong>remote roles</strong>, both full-time and contractor. EU timezone, no visa sponsorship needed.',
+      about_p3: 'Open to <strong>remote roles</strong> or relocation, full-time or contractor. EU citizen, based in the CET timezone.',
       stat1_label: 'Years with Angular',
       stat2_label: 'Years at CERN, Geneva',
       stat3_label: 'Angular versions covered',
@@ -1275,18 +1296,18 @@
       exp_title: 'Experience',
 
       neoris_period: 'Oct 2024 – Jul 2026',
-      neoris_role:   'Software Developer · Murcia, Spain (Remote)',
-      neoris_li1: 'Frontend developer across multiple Angular projects — covering layout, functionality, bug fixing, and testing.',
-      neoris_li2: 'Key contributor to the UEM (Universidad Europea de Madrid) migration project, owning frontend delivery end-to-end.',
-      neoris_li3: 'Led Angular migration from v15 to v20 with zero regression across the existing codebase.',
-      neoris_li4: 'Built UI screens using a proprietary client component library.',
+      neoris_role:   'Senior Software Developer · Murcia, Spain (Remote)',
+      neoris_li1: 'Led the migration of an application from Angular 15 to 20, adopting standalone components and current framework APIs while preserving existing functionality.',
+      neoris_li2: 'Built a shared Angular component library reused across teams, and worked with a client\'s proprietary library on other projects.',
+      neoris_li3: 'Implemented state management with NgRx Signal Store and RxJS to handle real-time data in complex workflows.',
+      neoris_li4: 'Owned frontend delivery on the migration project for Universidad Europea de Madrid.',
       neoris_li5: 'Integrated CI/CD pipelines to automate build, test, and deployment workflows.',
-      neoris_li6: 'Worked both solo and in cross-functional Agile teams.',
+      neoris_li6: 'Worked across 4 product teams of 2–4 developers, reviewing code and mentoring junior developers.',
 
       cern_period: 'Sep 2022 – Sep 2024',
       cern_role:   'Software Developer · Geneva, Switzerland',
-      cern_li1: 'Led frontend development of full-stack internal tools using Angular and Flask at one of the world\'s most demanding scientific institutions.',
-      cern_li2: 'Migrated legacy Angular codebases to modern versions with lazy loading, improving performance significantly.',
+      cern_li1: 'Led frontend development in a 5-person international team building full-stack internal tools with Angular and Flask.',
+      cern_li2: 'Migrated legacy Angular applications to modern versions and introduced lazy loading, noticeably reducing the initial load time of internal dashboards.',
       cern_li3: 'Integrated Rundeck for automated job execution directly from the frontend.',
       cern_li4: 'Built a Python automation library eliminating 15+ hours/week of manual processes across multiple teams.',
       cern_li5: 'Worked entirely in English — standups, code reviews, documentation, and demos with colleagues from 30+ countries.',
@@ -1294,8 +1315,8 @@
       cloverdoc_period: 'Oct 2021 – Jul 2022',
       cloverdoc_role:   'Software Developer · Orihuela, Spain',
       cloverdoc_li1: 'Built Python automation scripts for PDF invoice data extraction and compliance checks.',
-      cloverdoc_li2: 'Automated ETL workflows achieving a 30% increase in data processing efficiency.',
-      cloverdoc_li3: 'Engineered error-handling frameworks that reduced processing failures significantly.',
+      cloverdoc_li2: 'Automated the ETL workflows that process data and load it into MySQL.',
+      cloverdoc_li3: 'Added error handling to reduce processing failures.',
 
       certs_label: 'Certifications',
       certs_title: 'Courses &amp; Certifications',
@@ -1308,13 +1329,15 @@
 
       projects_label: 'What I\'ve built',
       projects_title: 'Projects',
-      tm_desc: 'Full-stack travel journal app where users log visited countries, write trip entries and explore destinations on an interactive 3D globe. Features CI/CD pipelines, 92 passing tests, image uploads via Cloudinary, and city autocomplete.',
+      ai_desc: 'AI assistant for Angular developers. An agent queries npm and GitHub behind a NestJS gateway that keeps the API key server-side and streams answers and tool activity in real time. An evaluation suite with 8 automated checks compares prompts: the refined one passes 97%, against 62% for a basic version. Demo access code on request.',
+      fd_desc: 'Microfrontend application in an Nx monorepo: a shell that loads three remotes at runtime and talks to them through an event bus. Includes session state with NgRx and a NestJS and PostgreSQL API with JWT authentication and refresh token rotation.',
+      tm_desc: 'Full-stack travel journal app where users log visited countries, write trip entries and explore destinations on an interactive 3D globe. Features CI/CD pipelines, around 90 unit tests, image uploads via Cloudinary, and city autocomplete.',
       ci_desc: 'Personal finance app with dashboard, transaction management, budget tracking per category, scheduled recurring expenses, and data visualisation charts. Built with React and Supabase (PostgreSQL) with full authentication.',
 
       contact_label: 'Let\'s talk',
-      contact_title: 'Open to remote opportunities.',
-      contact_sub:   'Senior Angular developer, EU timezone, no visa sponsorship needed.<br>Available for full-time roles and contractor projects.',
-      contact_reference: 'Reference available: <strong>Abel Cabezas Alonso</strong> · <span class="cern-inline" style="font-size:0.78rem">⚛️ CERN</span> · <a href="mailto:acabezas@cern.ch">acabezas@cern.ch</a>',
+      contact_title: 'Let\'s build something together.',
+      contact_sub:   'Senior Angular developer, EU citizen, CET timezone.<br>Available for full-time roles and contractor projects.',
+      contact_reference: 'References available on request.',
 
       footer_text: '© 2026 Alejandro Sánchez · Built with HTML, CSS &amp; vanilla JS · Deployed on Vercel',
     },
@@ -1327,10 +1350,10 @@
       nav_contact:    'Contactar',
       nav_cv:         '↓ CV',
 
-      hero_badge:       'Disponible en remoto',
+      hero_badge:       'Disponible en remoto o con reubicación',
       hero_title1:      'Construyendo interfaces',
       hero_title2:      'que realmente funcionan.',
-      hero_sub:         'Soy <strong>Alejandro Sánchez</strong>, Desarrollador Frontend Senior con base en Murcia, España. 5 años desarrollando aplicaciones web, más de 4 con Angular, incluyendo 2 años en <span class="cern-inline">🔬 CERN</span> en Ginebra, uno de los entornos de ingeniería más exigentes del mundo.',
+      hero_sub:         'Soy <strong>Alejandro Sánchez</strong>, Senior Frontend Engineer en Murcia, España. 5 años de experiencia, unos 4 con Angular, incluyendo 2 años en el <span class="cern-inline">🔬 CERN</span>, en Ginebra. También desarrollo agentes de IA con NestJS y la API de Claude.',
       hero_cta_work:    'Ver mis proyectos →',
       hero_cta_contact: 'Contactar',
       hero_cta_cv:      '↓ Descargar CV',
@@ -1338,9 +1361,9 @@
 
       about_label: 'Sobre mí',
       about_title: 'Ingeniero frontend con gusto por los problemas difíciles.',
-      about_p1: 'Me especializo en <strong>Angular</strong> — desde arquitectar sistemas de componentes standalone hasta liderar migraciones de versión (v12 → v22). He trabajado en proyectos que van desde herramientas de investigación científica en <span class="cern-inline">🔬 CERN</span> hasta plataformas empresariales en NEORIS, incluyendo un proyecto de migración para la <strong>Universidad Europea de Madrid</strong>.',
+      about_p1: 'Me especializo en <strong>Angular</strong>: arquitectura standalone, gestión de estado con Signals y NgRx, y migraciones de versión. En NEORIS lideré una migración de Angular 15 a 20 y construí una librería de componentes compartida entre equipos. Antes lideré el desarrollo frontend de un equipo de 5 personas en el <span class="cern-inline">🔬 CERN</span>.',
       about_p2: 'Me siento cómodo gestionando proyectos en solitario o integrado en equipos Agile multifuncionales. Mi inglés es profesional — trabajé íntegramente en inglés en <span class="cern-inline">🔬 CERN</span>, en standups, code reviews y documentación técnica con colegas de más de 30 países.',
-      about_p3: 'Actualmente abierto a <strong>roles en remoto</strong>, tanto a tiempo completo como contractor. Zona horaria EU, sin necesidad de visado.',
+      about_p3: 'Abierto a <strong>roles en remoto</strong> o con reubicación, a tiempo completo o como contractor. Ciudadano UE, en horario CET.',
       stat1_label: 'Años con Angular',
       stat2_label: 'Años en CERN, Ginebra',
       stat3_label: 'Versiones de Angular',
@@ -1353,18 +1376,18 @@
       exp_title: 'Experiencia',
 
       neoris_period: 'Oct 2024 – Jul 2026',
-      neoris_role:   'Software Developer · Murcia, España (Remoto)',
-      neoris_li1: 'Desarrollador frontend en múltiples proyectos Angular — layout, funcionalidad, corrección de bugs y testing.',
-      neoris_li2: 'Contribuidor clave en el proyecto de migración UEM (Universidad Europea de Madrid), llevando la entrega frontend de principio a fin.',
-      neoris_li3: 'Lideré la migración de Angular v15 a v20 sin regresiones en el codebase existente.',
-      neoris_li4: 'Construí pantallas UI usando una librería de componentes propietaria del cliente.',
+      neoris_role:   'Senior Software Developer · Murcia, España (Remoto)',
+      neoris_li1: 'Lideré la migración de una aplicación de Angular 15 a 20, adoptando componentes standalone y las APIs actuales del framework y manteniendo la funcionalidad existente.',
+      neoris_li2: 'Construí una librería de componentes Angular compartida y reutilizada entre equipos, y trabajé con la librería propietaria de un cliente en otros proyectos.',
+      neoris_li3: 'Implementé la gestión de estado con NgRx Signal Store y RxJS para datos en tiempo real en flujos complejos.',
+      neoris_li4: 'Fui responsable de la entrega frontend en el proyecto de migración de la Universidad Europea de Madrid.',
       neoris_li5: 'Integré pipelines de CI/CD para automatizar flujos de build, test y despliegue.',
-      neoris_li6: 'Trabajé tanto en solitario como en equipos Agile multifuncionales.',
+      neoris_li6: 'Trabajé en 4 equipos de producto de 2 a 4 desarrolladores, con code reviews y mentoring a desarrolladores junior.',
 
       cern_period: 'Sep 2022 – Sep 2024',
       cern_role:   'Software Developer · Ginebra, Suiza',
-      cern_li1: 'Lideré el desarrollo frontend de herramientas internas full-stack con Angular y Flask en una de las instituciones científicas más exigentes del mundo.',
-      cern_li2: 'Migré codebases Angular legacy a versiones modernas con lazy loading, mejorando el rendimiento significativamente.',
+      cern_li1: 'Lideré el desarrollo frontend en un equipo internacional de 5 personas que construía herramientas internas full-stack con Angular y Flask.',
+      cern_li2: 'Migré aplicaciones Angular legacy a versiones modernas e introduje lazy loading, reduciendo de forma notable el tiempo de carga inicial de dashboards internos.',
       cern_li3: 'Integré Rundeck para la ejecución automática de jobs directamente desde el frontend.',
       cern_li4: 'Construí una librería de automatización en Python que eliminó más de 15h/semana de procesos manuales en varios equipos.',
       cern_li5: 'Trabajé íntegramente en inglés — standups, code reviews, documentación y demos con colegas de más de 30 países.',
@@ -1372,8 +1395,8 @@
       cloverdoc_period: 'Oct 2021 – Jul 2022',
       cloverdoc_role:   'Software Developer · Orihuela, España',
       cloverdoc_li1: 'Desarrollé scripts de automatización en Python para extracción de datos de facturas PDF y verificaciones de cumplimiento.',
-      cloverdoc_li2: 'Automaticé flujos ETL logrando un aumento del 30% en la eficiencia del procesamiento de datos.',
-      cloverdoc_li3: 'Diseñé frameworks de gestión de errores que redujeron significativamente los fallos de procesamiento.',
+      cloverdoc_li2: 'Automaticé los flujos ETL que procesan los datos y los cargan en MySQL.',
+      cloverdoc_li3: 'Añadí gestión de errores para reducir los fallos de procesamiento.',
 
       certs_label: 'Certificaciones',
       certs_title: 'Cursos y Certificaciones',
@@ -1386,13 +1409,15 @@
 
       projects_label: 'Lo que he construido',
       projects_title: 'Proyectos',
-      tm_desc: 'App de diario de viajes full-stack donde los usuarios registran países visitados, escriben entradas de viaje y exploran destinos en un globo 3D interactivo. Incluye pipelines CI/CD, 92 tests pasando, subida de imágenes via Cloudinary y autocompletado de ciudades.',
+      ai_desc: 'Asistente de IA para desarrolladores Angular. Un agente consulta npm y GitHub tras un gateway NestJS que guarda la clave de API en el servidor y transmite respuestas y uso de herramientas en tiempo real. Una suite con 8 comprobaciones automáticas compara prompts: el refinado supera el 97%, frente al 62% de una versión básica. Código de acceso a la demo a petición.',
+      fd_desc: 'Aplicación de microfrontends en un monorepo Nx: un shell que carga tres remotos en tiempo de ejecución y se comunica con ellos mediante un event bus. Incluye estado de sesión con NgRx y una API NestJS y PostgreSQL con autenticación JWT y rotación de refresh tokens.',
+      tm_desc: 'App de diario de viajes full-stack donde los usuarios registran países visitados, escriben entradas de viaje y exploran destinos en un globo 3D interactivo. Incluye pipelines CI/CD, unos 90 tests unitarios, subida de imágenes via Cloudinary y autocompletado de ciudades.',
       ci_desc: 'App de finanzas personales con dashboard, gestión de transacciones, seguimiento de presupuesto por categoría, gastos recurrentes programados y gráficos de visualización de datos. Construida con React y Supabase (PostgreSQL) con autenticación completa.',
 
       contact_label: 'Hablemos',
-      contact_title: 'Abierto a oportunidades en remoto.',
-      contact_sub:   'Desarrollador Angular Senior, zona horaria EU, sin necesidad de visado.<br>Disponible para roles a tiempo completo y proyectos contractor.',
-      contact_reference: 'Referencia disponible: <strong>Abel Cabezas Alonso</strong> · <span class="cern-inline" style="font-size:0.78rem">⚛️ CERN</span> · <a href="mailto:acabezas@cern.ch">acabezas@cern.ch</a>',
+      contact_title: 'Construyamos algo juntos.',
+      contact_sub:   'Desarrollador Angular Senior, ciudadano UE, horario CET.<br>Disponible para roles a tiempo completo y proyectos como contractor.',
+      contact_reference: 'Referencias disponibles a petición.',
 
       footer_text: '© 2026 Alejandro Sánchez · Construido con HTML, CSS y JS vanilla · Desplegado en Vercel',
     }
